@@ -1,0 +1,3 @@
+
+class SearchAPIError(Exception):
+    pass
